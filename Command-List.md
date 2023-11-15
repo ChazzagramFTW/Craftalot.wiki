@@ -10,7 +10,5 @@ Here is the full list of commands in the plugin and how to use them!
 | Command   | Usage                 | Description                                        |
 | :-------- | :-------------------- | :------------------------------------------------- |
 | `spawn`   | `/ca edguard spawn`   | Summons Edguard into the world.                    |
-| :-------- | :-------------------- | :------------------------------------------------- |
 | `despawn` | `/ca edguard despawn' | Removes Edguard from the world.                    |
-| :-------- | :-------------------- | :------------------------------------------------- |
 | `movehere`| `/ca edguard movehere'| Teleports Edguard to where you are standing/facing.|
