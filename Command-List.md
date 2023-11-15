@@ -1,4 +1,5 @@
 Here is a guide on how to use all commands associated with the plugin.
+
 If any errors occur using these commands please report the issue via the discord: N/A
 
 ## Base Commands
