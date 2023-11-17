@@ -9,6 +9,7 @@ Stand-alone commands which can be used to navigate the entire plugin.
 | `help`       | `/ca help`    | Lists all commands in-game.      |
 | `list`       | `/ca list`    | Lists items in the craft list.   |
 | `edguard`    | `/ca edguard` | Base command to modify edguard.  |
+| `reload`     | `/ca reload`  | Reloads configuration files.     |
 | `version`    | `/ca version` | Checks the version of the plugin.|
 
 ## Edguard Commands
