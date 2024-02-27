@@ -10,7 +10,8 @@ To get started, simply use this command to grab the region wand in order to set 
 
 This will give you a stick labelled "Wand" which will be required for setting up regions.
 It looks like this:
-[img]
+
+![image](https://github.com/ChazzagramFTW/Craftalot/assets/130920885/109291af-c5a2-4ccc-9f6b-fe3862d17e0a)
 
 ## Step 2: Select your Region.
 A bit like world edit if you've ever used it before, you want to grab two corners of the area in which you want to put materials into. For example making a 3x3 cube which restocks materials. We will cover setting up the materials later.
@@ -52,10 +53,12 @@ Once you've gathered some materials (e.g. Stone, Oak Logs), we can then place th
 | `setblocks`       | `/caa setblocks {region-name}`    | Open the materials GUI for the selected region. |
 
 Once you have the Inventory open it will look like this:
-[img]
+
+![image](https://github.com/ChazzagramFTW/Craftalot/assets/130920885/9788e79d-f93d-4802-86a6-42d5732c502b)
 
 Once you have this interface open, simply drag the materials you've got into the GUI _(the placement of the materials does not matter, as long as they are in the GUI's inventory they will be added upon closing.)_
-[img]
+
+![image](https://github.com/ChazzagramFTW/Craftalot/assets/130920885/6770814f-0db6-4356-973c-aa606ac3413d)
 
 ## Step 5: Give it a try!
 Test if the region's restock function works by running this command to manually fill all regions with blocks:
