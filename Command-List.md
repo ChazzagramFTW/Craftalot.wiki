@@ -11,7 +11,7 @@ If any errors occur using these commands please report the issue via the discord
 ## Admin Base Commands
 Stand-alone commands which can be used to navigate the entire plugin by an admin.
 | Command      | Usage           | Description                      |
-| :--------    | :-------      | :-------------------------       |
+| :--------    | :----------      | :-------------------------       |
 | `help`       | `/caa help`    | Lists all commands in-game.      |
 | `gui`       | `/caa gui`    | Opens the GUI which customises/controls the games functionality.  |
 | `edguard`    | `/caa edguard` | Base command to modify edguard.  |
