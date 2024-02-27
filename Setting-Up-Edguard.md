@@ -27,4 +27,4 @@ If you wish to remove Edguard from your world you can simply use this command:
 | :-------- | :-------------------- | :------------------------------------------------- |
 | `despawn` | `/caa edguard despawn` | Removes Edguard from the world.                   |
 
-## And you're done! Now it's time to look at some other settings.. navigate on the menu to the left.
+## And you're done! Now it's time to look at some other settings.. navigate on the menu to the right.
