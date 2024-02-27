@@ -6,6 +6,6 @@
 * [Setup Material Regions](https://github.com/ChazzagramFTW/Craftalot/wiki/Setting-Up-Material-Regions-using-Wand)
 * [GUI Navigation](https://github.com/ChazzagramFTW/Craftalot/wiki/GUI-Navigation-(Settings,-Kit-&-Craftlist))
 # Important Info
-* Guide to Linking Regions & Craftlist
+* [Guide to Linking Regions & Craftlist](https://github.com/ChazzagramFTW/Craftalot/wiki/Guide-to-making-the-game-work-properly.)
 * Placeholders
 * Supported Versions
