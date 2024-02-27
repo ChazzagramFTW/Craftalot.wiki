@@ -8,4 +8,4 @@
 # Important Info
 * [Guide to Linking Regions & Craftlist](https://github.com/ChazzagramFTW/Craftalot/wiki/Guide-to-making-the-game-work-properly.)
 * [Placeholders](https://github.com/ChazzagramFTW/Craftalot/wiki/Placeholders-(PlaceholderAPI-Supported))
-* Supported Versions
+* [Supported Versions](https://github.com/ChazzagramFTW/Craftalot/wiki/Supported-Versions)
