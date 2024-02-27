@@ -5,6 +5,7 @@
 * [Setup Edguard](https://github.com/ChazzagramFTW/Craftalot/wiki/Setting-Up-Edguard)
 * [Setup Material Regions](https://github.com/ChazzagramFTW/Craftalot/wiki/Setting-Up-Material-Regions-using-Wand)
 * GUI Navigation
+# Important Info
 * Guide to Linking Regions & Craftlist
 * Placeholders
 * Supported Versions
