@@ -10,7 +10,7 @@ If any errors occur using these commands please report the issue via the discord
 
 ## Admin Base Commands
 Stand-alone commands which can be used to navigate the entire plugin by an admin.
-| Command      | Usage         | Description                      |
+| Command      | Usage           | Description                      |
 | :--------    | :-------      | :-------------------------       |
 | `help`       | `/caa help`    | Lists all commands in-game.      |
 | `gui`       | `/caa gui`    | Opens the GUI which customises/controls the games functionality.  |
@@ -19,6 +19,7 @@ Stand-alone commands which can be used to navigate the entire plugin by an admin
 | `version`    | `/caa version` | Checks the version of the plugin.|
 | `blacklist`    | `/caa blacklist` | Blacklist a player from playing the game (Used to ghost a game for administrative purposes). |
 | `wand`    | `/caa wand` | Region selection wand for making material regions. |
+| `restock`       | `/caa restock`    | Restocks all existing regions with their allocated materials. |
 
 ## Player Base Commands
 Stand-alone commands which can be used to navigate the entire plugin.
