@@ -7,5 +7,5 @@
 * [GUI Navigation](https://github.com/ChazzagramFTW/Craftalot/wiki/GUI-Navigation-(Settings,-Kit-&-Craftlist))
 # Important Info
 * [Guide to Linking Regions & Craftlist](https://github.com/ChazzagramFTW/Craftalot/wiki/Guide-to-making-the-game-work-properly.)
-* Placeholders
+* [Placeholders](https://github.com/ChazzagramFTW/Craftalot/wiki/Placeholders-(PlaceholderAPI-Supported))
 * Supported Versions
