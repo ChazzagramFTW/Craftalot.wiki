@@ -2,7 +2,7 @@
 * What is Craftalot?
 * Installation
 * [Command List](https://github.com/ChazzagramFTW/Craftalot/wiki/Command-List)
-* Setup Edguard
+* [Setup Edguard](https://github.com/ChazzagramFTW/Craftalot/wiki/Setting-Up-Edguard)
 * GUI Navigation
 * Placeholders
 * Supported Versions
