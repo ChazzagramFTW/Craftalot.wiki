@@ -25,6 +25,7 @@ Stand-alone commands which can be used to navigate the entire plugin by an admin
 Stand-alone commands which can be used to navigate the entire plugin.
 | Command      | Usage         | Description                      |
 | :--------    | :-------      | :-------------------------       |
+| `help`       | `/ca help`    | List all player-based commands.      |
 | `join`       | `/ca join`    | Join a running game.      |
 | `leave`      | `/ca leave`   | Leave a running game.   |
 
